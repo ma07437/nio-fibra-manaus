@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowRight,
   ChevronLeft,
@@ -23,6 +23,7 @@ import planEssencial from "@/assets/plan-essencial.jpg";
 import planSuper from "@/assets/plan-super.jpg";
 import planUltra from "@/assets/plan-ultra.jpg";
 import buildingImg from "@/assets/building-balloon.jpg";
+import heroHouse from "@/assets/hero-house.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -70,58 +71,155 @@ const Header = () => (
   </header>
 );
 
-const Hero = () => (
-  <section
-    className="relative overflow-hidden"
-    style={{ backgroundColor: "var(--brand-cream)" }}
-  >
-    <div
-      className="absolute -left-20 top-10 h-[420px] w-[260px] rounded-full opacity-90"
-      style={{ backgroundColor: "var(--brand-green)" }}
-    />
-    <div className="relative mx-auto grid max-w-6xl items-center gap-6 px-5 pb-16 pt-10 md:grid-cols-2 md:pt-16">
-      <div className="relative z-10 flex justify-center">
-        <img
-          src={awardImg}
-          alt="Troféu Opensignal Fixed Broadband Experience Awards Nio Brazil 2025"
-          width={400}
-          height={600}
-          className="h-auto w-[260px] md:w-[360px]"
-        />
-      </div>
-      <div className="relative z-10">
-        <h1
-          className="text-[2.6rem] font-black leading-[1.05] tracking-tight md:text-6xl"
-          style={{ color: "oklch(0.42 0.22 142)" }}
+type Slide = {
+  key: string;
+  image: string;
+  imageAlt: string;
+  imageClass: string;
+  title: React.ReactNode;
+  caption: string;
+};
+
+const heroSlides: Slide[] = [
+  {
+    key: "award",
+    image: awardImg,
+    imageAlt: "Troféu Opensignal Nio Brazil 2025",
+    imageClass: "w-[230px] md:w-[340px]",
+    title: (
+      <>
+        Eleita a Internet fixa{" "}
+        <span
+          className="inline-block rounded-full px-3 py-0.5"
+          style={{ backgroundColor: "var(--brand-green)", color: "var(--brand-dark)" }}
         >
-          Eleita a Internet fixa{" "}
-          <span
-            className="inline-block rounded-full px-3 py-0.5"
-            style={{ backgroundColor: "var(--brand-green)", color: "var(--brand-dark)" }}
-          >
-            mais confiável
-          </span>{" "}
-          do Brasil
-        </h1>
-        <p className="mt-6 max-w-md text-sm text-muted-foreground md:text-base">
-          Opensignal Awards – Experiência em Confiabilidade, Brasil, Relatório FBBE,
-          Outubro de 2025
-        </p>
+          mais confiável
+        </span>{" "}
+        do Brasil
+      </>
+    ),
+    caption:
+      "Opensignal Awards – Experiência em Confiabilidade, Brasil, Relatório FBBE, Outubro de 2025",
+  },
+  {
+    key: "preco",
+    image: heroHouse,
+    imageAlt: "Casa 3D com ícones de wifi, controle e raio",
+    imageClass: "w-[280px] md:w-[420px]",
+    title: (
+      <>
+        A internet fibra{" "}
+        <span style={{ color: "var(--brand-green)" }}>com preço fixo</span> até Jan/2028
+      </>
+    ),
+    caption: "Planos a partir de R$ 100/mês — sem reajuste surpresa.",
+  },
+];
+
+const Hero = () => {
+  const [idx, setIdx] = useState(0);
+  const total = heroSlides.length;
+
+  useEffect(() => {
+    const t = setInterval(() => setIdx((i) => (i + 1) % total), 5500);
+    return () => clearInterval(t);
+  }, [total]);
+
+  const go = (dir: number) => setIdx((i) => (i + dir + total) % total);
+
+  return (
+    <section
+      className="relative overflow-hidden"
+      style={{ backgroundColor: "var(--brand-cream)" }}
+    >
+      <div
+        className="absolute -left-20 top-10 h-[420px] w-[260px] rounded-full opacity-90"
+        style={{ backgroundColor: "var(--brand-green)" }}
+      />
+
+      <div className="relative">
+        <div
+          className="flex transition-transform duration-700 ease-out"
+          style={{ transform: `translateX(-${idx * 100}%)` }}
+        >
+          {heroSlides.map((s, i) => {
+            const active = i === idx;
+            return (
+              <div
+                key={s.key}
+                className="min-w-full px-5 pb-16 pt-10 md:pt-16"
+                aria-hidden={!active}
+              >
+                <div className="mx-auto grid max-w-6xl items-center gap-6 md:grid-cols-2">
+                  <div
+                    className="relative z-10 flex justify-center transition-all duration-700"
+                    style={{
+                      opacity: active ? 1 : 0,
+                      transform: active ? "translateY(0) scale(1)" : "translateY(20px) scale(0.95)",
+                    }}
+                  >
+                    <img
+                      src={s.image}
+                      alt={s.imageAlt}
+                      width={420}
+                      height={520}
+                      className={`h-auto ${s.imageClass} drop-shadow-xl`}
+                    />
+                  </div>
+                  <div
+                    className="relative z-10 transition-all duration-700 delay-150"
+                    style={{
+                      opacity: active ? 1 : 0,
+                      transform: active ? "translateX(0)" : "translateX(30px)",
+                    }}
+                  >
+                    <h1
+                      className="text-[2.5rem] font-black leading-[1.05] tracking-tight md:text-6xl"
+                      style={{ color: "oklch(0.32 0.12 145)" }}
+                    >
+                      {s.title}
+                    </h1>
+                    <p className="mt-6 max-w-md text-sm text-muted-foreground md:text-base">
+                      {s.caption}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        <button
+          aria-label="anterior"
+          onClick={() => go(-1)}
+          className="absolute left-3 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow-md transition-transform hover:scale-110"
+        >
+          <ChevronLeft className="h-5 w-5" />
+        </button>
+        <button
+          aria-label="próximo"
+          onClick={() => go(1)}
+          className="absolute right-3 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow-md transition-transform hover:scale-110"
+        >
+          <ChevronRight className="h-5 w-5" />
+        </button>
+
+        <div className="absolute inset-x-0 bottom-2 z-20 flex justify-center gap-2">
+          {heroSlides.map((s, i) => (
+            <button
+              key={s.key}
+              onClick={() => setIdx(i)}
+              aria-label={`Slide ${i + 1}`}
+              className="h-2 rounded-full transition-all duration-300"
+              style={{
+                width: i === idx ? 28 : 8,
+                backgroundColor: i === idx ? "var(--brand-dark)" : "oklch(0.7 0.05 150)",
+              }}
+            />
+          ))}
+        </div>
       </div>
 
-      <button
-        aria-label="anterior"
-        className="absolute left-3 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow md:flex"
-      >
-        <ChevronLeft className="h-5 w-5" />
-      </button>
-      <button
-        aria-label="próximo"
-        className="absolute right-3 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow md:flex"
-      >
-        <ChevronRight className="h-5 w-5" />
-      </button>
-    </div>
 
     <div className="mx-auto max-w-2xl px-5 pb-12">
       <h2 className="text-center text-2xl font-extrabold" style={{ color: "var(--brand-dark)" }}>
@@ -152,8 +250,9 @@ const Hero = () => (
         Não sei meu CEP
       </p>
     </div>
-  </section>
-);
+    </section>
+  );
+};
 
 type Plan = {
   name: string;
