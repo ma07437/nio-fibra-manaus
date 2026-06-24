@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowRight,
   ChevronLeft,
@@ -23,6 +23,7 @@ import planEssencial from "@/assets/plan-essencial.jpg";
 import planSuper from "@/assets/plan-super.jpg";
 import planUltra from "@/assets/plan-ultra.jpg";
 import buildingImg from "@/assets/building-balloon.jpg";
+import heroHouse from "@/assets/hero-house.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
