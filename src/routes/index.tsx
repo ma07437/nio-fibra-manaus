@@ -250,8 +250,9 @@ const Hero = () => {
         Não sei meu CEP
       </p>
     </div>
-  </section>
-);
+    </section>
+  );
+};
 
 type Plan = {
   name: string;
