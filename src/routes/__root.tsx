@@ -77,6 +77,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { title: "Nio fibra" },
+      { property: "og:title", content: "Nio fibra" },
+      { name: "twitter:title", content: "Nio fibra" },
+      { name: "description", content: "Conheça a internet fibra sem surpresas na fatura, Globoplay por 12 meses, Wi-Fi 6 e desconto de R$ 10,00 no pagamento com cartão. Confira disponibilidade!" },
+      { property: "og:description", content: "Conheça a internet fibra sem surpresas na fatura, Globoplay por 12 meses, Wi-Fi 6 e desconto de R$ 10,00 no pagamento com cartão. Confira disponibilidade!" },
+      { name: "twitter:description", content: "Conheça a internet fibra sem surpresas na fatura, Globoplay por 12 meses, Wi-Fi 6 e desconto de R$ 10,00 no pagamento com cartão. Confira disponibilidade!" },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/f166180e-6de3-4a41-a637-1d73856b5bc4" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/f166180e-6de3-4a41-a637-1d73856b5bc4" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:type", content: "website" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
