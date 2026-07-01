@@ -19,6 +19,7 @@ import {
   Accessibility,
 } from "lucide-react";
 import awardImg from "@/assets/award.jpg";
+import headerImg from "@/assets/rodape-superior.png.asset.json";
 
 import planEssencial from "@/assets/plan-essencial.jpg";
 import planSuper from "@/assets/plan-super.jpg";
