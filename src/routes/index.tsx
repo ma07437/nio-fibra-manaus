@@ -19,6 +19,7 @@ import {
   Accessibility,
 } from "lucide-react";
 import awardImg from "@/assets/award.jpg";
+import logoImg from "@/assets/logo-nio.png";
 import planEssencial from "@/assets/plan-essencial.jpg";
 import planSuper from "@/assets/plan-super.jpg";
 import planUltra from "@/assets/plan-ultra.jpg";
@@ -45,12 +46,11 @@ export const Route = createFileRoute("/")({
 });
 
 const NioLogo = ({ className = "" }: { className?: string }) => (
-  <span
-    className={`font-black text-[2rem] leading-none tracking-tight ${className}`}
-    style={{ color: "var(--brand-green)", fontFamily: "Manrope, sans-serif" }}
-  >
-    nio
-  </span>
+  <img
+    src={logoImg}
+    alt="Nio"
+    className={`h-8 w-auto ${className}`}
+  />
 );
 
 const Header = () => (
