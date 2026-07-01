@@ -19,6 +19,7 @@ import {
   Accessibility,
 } from "lucide-react";
 import awardImg from "@/assets/award.jpg";
+import headerImg from "@/assets/rodape-superior.png.asset.json";
 
 import planEssencial from "@/assets/plan-essencial.jpg";
 import planSuper from "@/assets/plan-super.jpg";
@@ -68,20 +69,12 @@ const NioLogo = ({ className = "" }: { className?: string }) => (
 );
 
 const Header = () => (
-  <header
-    className="sticky top-0 z-40 w-full"
-    style={{ backgroundColor: "var(--brand-dark)" }}
-  >
-    <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-      <NioLogo />
-      <button
-        className="flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-transform hover:scale-[1.02]"
-        style={{ backgroundColor: "var(--brand-green)", color: "var(--brand-dark)" }}
-      >
-        <User className="h-4 w-4" strokeWidth={2.5} />
-        Já sou cliente
-      </button>
-    </div>
+  <header className="sticky top-0 z-40 w-full">
+    <img
+      src={headerImg.url}
+      alt="Nio - Já sou cliente"
+      className="block w-full h-auto"
+    />
   </header>
 );
 
