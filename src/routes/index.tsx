@@ -68,13 +68,24 @@ const NioLogo = ({ className = "" }: { className?: string }) => (
   </svg>
 );
 
+const WHATSAPP_NUMBER = "5592986208441";
+const waLink = (message: string) =>
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
 const Header = () => (
   <header className="sticky top-0 z-40 w-full">
-    <img
-      src={headerImg.url}
-      alt="Nio - Já sou cliente"
-      className="block w-full h-auto"
-    />
+    <a
+      href="http://niointernet.com.br/ajuda"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Já sou cliente - Central de ajuda Nio"
+    >
+      <img
+        src={headerImg.url}
+        alt="Nio - Já sou cliente"
+        className="block w-full h-auto"
+      />
+    </a>
   </header>
 );
 
@@ -357,13 +368,18 @@ const PlanCard = ({ plan }: { plan: Plan }) => (
       <p className="text-xs text-muted-foreground">Ou R$ {plan.cardPrice} /mês no cartão</p>
     </div>
     <div className="px-6 py-5">
-      <button
+      <a
+        href={waLink(
+          `Olá! Tenho interesse no plano ${plan.name} (${plan.speed}) por R$ ${plan.price}/mês. Poderia me passar mais informações?`
+        )}
+        target="_blank"
+        rel="noopener noreferrer"
         className="flex w-full items-center justify-center gap-2 rounded-full py-3.5 text-sm font-semibold text-white transition-transform hover:scale-[1.01]"
         style={{ backgroundColor: "var(--brand-dark)" }}
       >
         <ShoppingCart className="h-4 w-4" />
         Selecionar plano
-      </button>
+      </a>
     </div>
     <div className="space-y-4 px-6 pb-5">
       {plan.features.map((f, i) => (
@@ -509,7 +525,12 @@ const Footer = () => {
       </div>
 
       <div className="px-5 pb-8 pt-2">
-        <button
+        <a
+          href={waLink(
+            "Olá! Gostaria de saber se a Nio já chegou no meu endereço. Pode me ajudar com a consulta?"
+          )}
+          target="_blank"
+          rel="noopener noreferrer"
           className="flex w-full items-center justify-center gap-2 rounded-full py-5 text-center text-base font-semibold text-white shadow-lg"
           style={{ backgroundColor: "var(--brand-pink)" }}
         >
@@ -518,7 +539,7 @@ const Footer = () => {
             <br />
             <span className="font-bold">Clique aqui e confira</span>
           </span>
-        </button>
+        </a>
       </div>
     </footer>
   );
