@@ -46,12 +46,11 @@ export const Route = createFileRoute("/")({
 });
 
 const NioLogo = ({ className = "" }: { className?: string }) => (
-  <span
-    className={`font-black text-[2rem] leading-none tracking-tight ${className}`}
-    style={{ color: "var(--brand-green)", fontFamily: "Manrope, sans-serif" }}
-  >
-    nio
-  </span>
+  <img
+    src={logoImg}
+    alt="Nio"
+    className={`h-8 w-auto ${className}`}
+  />
 );
 
 const Header = () => (
