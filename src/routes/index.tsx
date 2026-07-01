@@ -220,36 +220,6 @@ const Hero = () => {
         </div>
       </div>
 
-
-    <div className="mx-auto max-w-2xl px-5 pb-12">
-      <h2 className="text-center text-2xl font-extrabold" style={{ color: "var(--brand-dark)" }}>
-        Será que a Nio chegou aí?
-      </h2>
-      <div
-        className="mx-auto mt-5 flex items-center gap-2 rounded-full border-2 bg-white p-2 pl-5"
-        style={{ borderColor: "var(--brand-dark)" }}
-      >
-        <input
-          placeholder="Digite seu CEP"
-          className="w-1/2 bg-transparent text-sm outline-none placeholder:text-muted-foreground"
-        />
-        <span className="text-muted-foreground">|</span>
-        <input
-          placeholder="N° casa/prédio"
-          className="w-1/2 bg-transparent text-sm outline-none placeholder:text-muted-foreground"
-        />
-        <button
-          aria-label="buscar"
-          className="ml-auto flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-white"
-          style={{ backgroundColor: "var(--brand-pink)" }}
-        >
-          <ArrowRight className="h-5 w-5" />
-        </button>
-      </div>
-      <p className="mt-4 text-center text-sm font-semibold underline" style={{ color: "var(--brand-dark)" }}>
-        Não sei meu CEP
-      </p>
-    </div>
     </section>
   );
 };
