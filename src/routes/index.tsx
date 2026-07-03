@@ -4,7 +4,6 @@ import {
   ArrowRight,
   ChevronLeft,
   ChevronRight,
-  Phone,
   ShoppingCart,
   Wifi,
   Wallet,
