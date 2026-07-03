@@ -626,13 +626,6 @@ const FloatingActions = () => (
       <Accessibility className="h-6 w-6" />
     </button>
     <button
-      aria-label="ligar"
-      className="fixed bottom-6 right-5 z-30 grid h-14 w-14 place-items-center rounded-full text-white shadow-xl"
-      style={{ backgroundColor: "oklch(0.42 0.18 145)" }}
-    >
-      <Phone className="h-6 w-6" />
-    </button>
-    <button
       aria-label="voltar ao topo"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       className="fixed bottom-24 right-5 z-30 grid h-12 w-12 place-items-center rounded-full text-white shadow-lg"
