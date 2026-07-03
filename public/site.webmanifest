@@ -1,0 +1,14 @@
+{
+  "name": "Nio Internet",
+  "short_name": "Nio",
+  "description": "Internet fibra óptica com Wi-Fi 6, alta velocidade e internet ilimitada.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00A651",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/favicon.ico", "sizes": "any", "type": "image/x-icon" }
+  ]
+}

@@ -27,19 +27,87 @@ import planUltra from "@/assets/plan-ultra.jpg";
 import buildingImg from "@/assets/building-balloon.jpg";
 import heroHouse from "@/assets/hero-house.jpg";
 
+const SITE_URL = "https://niointernett.lovable.app";
+const HOME_TITLE =
+  "Nio Internet Fibra Óptica — Wi-Fi 6, Alta Velocidade e Internet Ilimitada";
+const HOME_DESCRIPTION =
+  "Planos de internet fibra óptica da Nio com Wi-Fi 6, Globoplay incluso, alta velocidade e internet ilimitada. Soluções residenciais e empresariais em todo o Brasil.";
+const HOME_OG_IMAGE =
+  "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/f166180e-6de3-4a41-a637-1d73856b5bc4";
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Nio Internet — A internet fixa mais confiável do Brasil" },
+      { title: HOME_TITLE },
+      { name: "description", content: HOME_DESCRIPTION },
+      { property: "og:title", content: HOME_TITLE },
+      { property: "og:description", content: HOME_DESCRIPTION },
+      { property: "og:url", content: SITE_URL + "/" },
+      { property: "og:image", content: HOME_OG_IMAGE },
+      { property: "og:image:alt", content: "Nio Internet — Fibra Óptica com Wi-Fi 6" },
+      { name: "twitter:title", content: HOME_TITLE },
+      { name: "twitter:description", content: HOME_DESCRIPTION },
+      { name: "twitter:image", content: HOME_OG_IMAGE },
+    ],
+    links: [{ rel: "canonical", href: SITE_URL + "/" }],
+    scripts: [
       {
-        name: "description",
-        content:
-          "Planos de fibra óptica da Nio com Wi-Fi 6, Globoplay incluso e cobertura ampliada. Eleita a internet fixa mais confiável do Brasil pela Opensignal 2025.",
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Service",
+          serviceType: "Internet Fibra Óptica",
+          provider: { "@type": "Organization", name: "Nio Internet", url: SITE_URL },
+          areaServed: { "@type": "Country", name: "Brasil" },
+          description:
+            "Planos de internet fibra óptica residencial e empresarial com Wi-Fi 6, alta velocidade e internet ilimitada.",
+          offers: [
+            { "@type": "Offer", name: "Plano Essencial", category: "Internet Residencial" },
+            { "@type": "Offer", name: "Plano Super", category: "Internet Residencial" },
+            { "@type": "Offer", name: "Plano Ultra", category: "Internet Residencial" },
+          ],
+        }),
       },
-      { property: "og:title", content: "Nio Internet — Fibra rápida e confiável" },
       {
-        property: "og:description",
-        content: "Planos de 500 Mega a 1 Giga com Wi-Fi 6, Globoplay e suporte premium.",
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: [
+            {
+              "@type": "Question",
+              name: "A Nio Internet oferece Wi-Fi 6?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Sim. Todos os planos Nio incluem roteador Wi-Fi 6 para maior velocidade e estabilidade.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "A internet da Nio é ilimitada?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Sim. Todos os planos de fibra óptica da Nio são ilimitados, sem franquia de dados.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "A Nio atende empresas?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Sim. A Nio oferece planos empresariais de fibra óptica com alta velocidade e suporte dedicado.",
+              },
+            },
+            {
+              "@type": "Question",
+              name: "Como saber se a Nio chegou na minha região?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Você pode consultar a disponibilidade via WhatsApp (92) 98620-8441 e nossa equipe confirma a cobertura.",
+              },
+            },
+          ],
+        }),
       },
     ],
   }),
@@ -181,6 +249,8 @@ const Hero = () => {
                       alt={s.imageAlt}
                       width={420}
                       height={520}
+                      loading="lazy"
+                      decoding="async"
                       className={`h-auto ${s.imageClass} drop-shadow-xl`}
                     />
                   </div>
