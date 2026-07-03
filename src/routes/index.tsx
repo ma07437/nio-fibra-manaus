@@ -249,6 +249,8 @@ const Hero = () => {
                       alt={s.imageAlt}
                       width={420}
                       height={520}
+                      loading="lazy"
+                      decoding="async"
                       className={`h-auto ${s.imageClass} drop-shadow-xl`}
                     />
                   </div>
