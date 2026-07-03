@@ -673,6 +673,7 @@ function Index() {
       </main>
       <Footer />
       <FloatingActions />
+      <ChatBot />
       <CookieBar />
     </div>
   );
