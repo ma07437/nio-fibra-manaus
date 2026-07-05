@@ -336,9 +336,21 @@ const plans: Plan[] = [
     description: "Ideal pra quem quer resolver a internet de casa com praticidade, estabilidade e economia.",
   },
   {
+    name: "Nio Fibra Essencial",
+    speed: "600 Mega",
+    price: "110",
+    cardPrice: "95",
+    image: planEssencial,
+    features: [
+      { icon: <Wifi className="h-5 w-5" />, label: "Roteador Wi-Fi" },
+      { icon: <Wallet className="h-5 w-5" />, label: "Menor preço, mais economia" },
+    ],
+    description: "Ideal pra quem quer resolver a internet de casa com praticidade, estabilidade e economia.",
+  },
+  {
     name: "Nio Fibra Super",
-    speed: "700 Mega",
-    price: "130",
+    speed: "800 Mega",
+    price: "135",
     cardPrice: "120",
     image: planSuper,
     features: [
@@ -367,6 +379,7 @@ const plans: Plan[] = [
     ],
     description: "Pra quem quer subir o nível da internet e conectar vários dispositivos sem complicação.",
   },
+
   {
     name: "Nio Fibra Ultra",
     speed: "1 Giga",
