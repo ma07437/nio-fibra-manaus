@@ -384,7 +384,8 @@ const plans: Plan[] = [
     name: "Nio Fibra Ultra",
     speed: "1 Giga",
     price: "160",
-    cardPrice: "150",
+    cardPrice: "145",
+
     image: planUltra,
     features: [
       {
