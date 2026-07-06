@@ -22,6 +22,7 @@ import { ChatBot } from "@/components/ChatBot";
 import headerImg from "@/assets/rodape-superior.png.asset.json";
 
 import plan500 from "@/assets/plan-500.jpg";
+import plan500new from "@/assets/plan-500-new.png";
 import planEssencial from "@/assets/plan-essencial.jpg";
 import planSuper from "@/assets/plan-super.jpg";
 import planUltra from "@/assets/plan-ultra.jpg";
