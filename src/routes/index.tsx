@@ -21,6 +21,7 @@ import awardImg from "@/assets/award.jpg";
 import { ChatBot } from "@/components/ChatBot";
 import headerImg from "@/assets/rodape-superior.png.asset.json";
 
+import plan500 from "@/assets/plan-500.jpg";
 import planEssencial from "@/assets/plan-essencial.jpg";
 import planSuper from "@/assets/plan-super.jpg";
 import planUltra from "@/assets/plan-ultra.jpg";
@@ -328,7 +329,7 @@ const plans: Plan[] = [
     speed: "500 Mega",
     price: "100",
     cardPrice: "90",
-    image: planEssencial,
+    image: plan500,
     features: [
       { icon: <Wifi className="h-5 w-5" />, label: "Roteador Wi-Fi 5" },
       { icon: <Wallet className="h-5 w-5" />, label: "Menor preço, mais economia" },
