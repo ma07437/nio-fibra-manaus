@@ -22,6 +22,7 @@ import { ChatBot } from "@/components/ChatBot";
 import headerImg from "@/assets/rodape-superior.png.asset.json";
 
 import plan500 from "@/assets/plan-500.jpg";
+import plan500new from "@/assets/plan-500-new.png";
 import planEssencial from "@/assets/plan-essencial.jpg";
 import planSuper from "@/assets/plan-super.jpg";
 import planUltra from "@/assets/plan-ultra.jpg";
@@ -321,6 +322,7 @@ type Plan = {
   image: string;
   features: { icon: React.ReactNode; label: React.ReactNode }[];
   description: string;
+  badge?: string;
 };
 
 const plans: Plan[] = [
@@ -329,12 +331,13 @@ const plans: Plan[] = [
     speed: "500 Mega",
     price: "100",
     cardPrice: "90",
-    image: plan500,
+    image: plan500new,
     features: [
       { icon: <Wifi className="h-5 w-5" />, label: "Roteador Wi-Fi 5" },
       { icon: <Wallet className="h-5 w-5" />, label: "Menor preço, mais economia" },
     ],
     description: "Ideal pra quem quer resolver a internet de casa com praticidade, estabilidade e economia.",
+    badge: "Por tempo limitado",
   },
   {
     name: "Nio Fibra Essencial",
@@ -441,6 +444,11 @@ const PlanCard = ({ plan }: { plan: Plan }) => (
         className="absolute inset-0 h-full w-full object-cover"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/15 to-transparent" />
+      {plan.badge && (
+        <div className="absolute right-4 top-4 rounded-full bg-red-600 px-3 py-1 text-xs font-bold text-white shadow-md">
+          {plan.badge}
+        </div>
+      )}
       <div className="absolute left-5 top-5 text-white">
         <p className="text-sm font-medium opacity-95">{plan.name}</p>
         <p className="text-4xl font-black leading-none">{plan.speed}</p>
