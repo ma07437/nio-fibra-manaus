@@ -331,12 +331,13 @@ const plans: Plan[] = [
     speed: "500 Mega",
     price: "100",
     cardPrice: "90",
-    image: plan500,
+    image: plan500new,
     features: [
       { icon: <Wifi className="h-5 w-5" />, label: "Roteador Wi-Fi 5" },
       { icon: <Wallet className="h-5 w-5" />, label: "Menor preço, mais economia" },
     ],
     description: "Ideal pra quem quer resolver a internet de casa com praticidade, estabilidade e economia.",
+    badge: "Por tempo limitado",
   },
   {
     name: "Nio Fibra Essencial",
