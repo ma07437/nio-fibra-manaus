@@ -322,6 +322,7 @@ type Plan = {
   image: string;
   features: { icon: React.ReactNode; label: React.ReactNode }[];
   description: string;
+  badge?: string;
 };
 
 const plans: Plan[] = [
