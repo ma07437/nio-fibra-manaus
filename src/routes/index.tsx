@@ -329,7 +329,7 @@ const plans: Plan[] = [
     speed: "500 Mega",
     price: "100",
     cardPrice: "90",
-    image: planEssencial,
+    image: plan500,
     features: [
       { icon: <Wifi className="h-5 w-5" />, label: "Roteador Wi-Fi 5" },
       { icon: <Wallet className="h-5 w-5" />, label: "Menor preço, mais economia" },
