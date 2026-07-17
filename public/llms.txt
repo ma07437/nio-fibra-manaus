@@ -1,0 +1,13 @@
+# Nio Internet
+
+> Provedor de internet fibra óptica com Wi-Fi 6, Globoplay incluso, alta velocidade e planos residenciais e empresariais no Brasil.
+
+A Nio oferece planos de internet fibra óptica de 500 Mega a 1 Giga com preço fixo, Wi-Fi 6, suporte especializado e opções para residências e empresas (CNPJ).
+
+## Pages
+
+- [Home](/): Planos residenciais (500 Mega, 600 Mega, 800 Mega e 1 Giga), plano empresarial 1 Giga, FAQ e informações da Nio.
+
+## Optional
+
+- [Sitemap](/sitemap.xml): Mapa do site em XML.
