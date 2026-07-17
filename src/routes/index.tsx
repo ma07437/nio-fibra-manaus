@@ -226,6 +226,11 @@ const Hero = () => {
       />
 
       <div className="relative">
+        <div className="mx-auto max-w-6xl px-5 pt-8 md:pt-10">
+          <h1 className="text-center text-2xl font-black leading-tight tracking-tight md:text-left md:text-3xl" style={{ color: "oklch(0.32 0.12 145)" }}>
+            Nio Internet — Fibra Óptica de Alta Velocidade com Wi-Fi 6
+          </h1>
+        </div>
         <div
           className="flex transition-transform duration-700 ease-out"
           style={{ transform: `translateX(-${idx * 100}%)` }}
@@ -235,7 +240,7 @@ const Hero = () => {
             return (
               <div
                 key={s.key}
-                className="min-w-full px-5 pb-16 pt-10 md:pt-16"
+                className="min-w-full px-5 pb-16 pt-6 md:pt-8"
                 aria-hidden={!active}
               >
                 <div className="mx-auto grid max-w-6xl items-center gap-6 md:grid-cols-2">
@@ -263,12 +268,12 @@ const Hero = () => {
                       transform: active ? "translateX(0)" : "translateX(30px)",
                     }}
                   >
-                    <h1
+                    <h2
                       className="text-[2.5rem] font-black leading-[1.05] tracking-tight md:text-6xl"
                       style={{ color: "oklch(0.32 0.12 145)" }}
                     >
                       {s.title}
-                    </h1>
+                    </h2>
                     <p className="mt-6 max-w-md text-sm text-muted-foreground md:text-base">
                       {s.caption}
                     </p>
