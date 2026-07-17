@@ -31,7 +31,7 @@ import heroHouse from "@/assets/hero-house.jpg";
 
 const SITE_URL = "https://niointernett.lovable.app";
 const HOME_TITLE =
-  "Nio Internet Fibra Óptica — Wi-Fi 6, Alta Velocidade e Internet Ilimitada";
+  "Nio Internet Fibra Óptica — Wi-Fi 6 e Alta Velocidade";
 const HOME_DESCRIPTION =
   "Planos de internet fibra óptica da Nio com Wi-Fi 6, Globoplay incluso, alta velocidade e internet ilimitada. Soluções residenciais e empresariais em todo o Brasil.";
 const HOME_OG_IMAGE =
