@@ -630,9 +630,16 @@ const Footer = () => {
           )}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex w-full items-center justify-center gap-2 rounded-full py-5 text-center text-base font-semibold text-white shadow-lg"
+          className="flex w-full items-center justify-center gap-3 rounded-full py-5 text-center text-base font-semibold text-white shadow-lg"
           style={{ backgroundColor: "var(--brand-pink)" }}
         >
+          <img
+            src={whatsappLogo.url}
+            alt="WhatsApp"
+            width={28}
+            height={28}
+            className="h-7 w-7 shrink-0 rounded-full bg-white p-0.5"
+          />
           <span>
             Será que a Nio chegou aí?
             <br />
