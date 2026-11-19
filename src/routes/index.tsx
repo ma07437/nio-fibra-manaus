@@ -30,11 +30,11 @@ import planUltra from "@/assets/plan-ultra.jpg";
 import buildingImg from "@/assets/building-balloon.jpg";
 import heroHouse from "@/assets/hero-house.jpg";
 
-const SITE_URL = "https://niointernett.lovable.app";
+const SITE_URL = "https://niofibrainternet.lovable.app";
 const HOME_TITLE =
-  "Nio Internet Fibra Óptica — Wi-Fi 6 e Alta Velocidade";
+  "Internet Wi-Fi Fibra Óptica Nio — 500 Mega a 1 Giga";
 const HOME_DESCRIPTION =
-  "Planos de internet fibra óptica da Nio com Wi-Fi 6, Globoplay incluso, alta velocidade e internet ilimitada. Soluções residenciais e empresariais em todo o Brasil.";
+  "Internet Wi-Fi fibra óptica Nio: planos de 500 Mega a 1 Giga a partir de R$ 90, Wi-Fi 6, Globoplay incluso e preço fixo. Para casa e empresas em todo o Brasil.";
 const HOME_OG_IMAGE =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/f166180e-6de3-4a41-a637-1d73856b5bc4";
 

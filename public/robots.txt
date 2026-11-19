@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
-Sitemap: https://niointernett.lovable.app/sitemap.xml
+Sitemap: https://niofibrainternet.lovable.app/sitemap.xml

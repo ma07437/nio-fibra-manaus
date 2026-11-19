@@ -111,10 +111,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@graph": [
             {
               "@type": "Organization",
-              "@id": "https://niointernett.lovable.app/#organization",
+              "@id": "https://niofibrainternet.lovable.app/#organization",
               name: "Nio Internet",
-              url: "https://niointernett.lovable.app",
-              logo: "https://niointernett.lovable.app/favicon.ico",
+              url: "https://niofibrainternet.lovable.app",
+              logo: "https://niofibrainternet.lovable.app/favicon.ico",
               description:
                 "Provedor de internet fibra óptica com planos residenciais e empresariais, Wi-Fi 6 e alta velocidade.",
               contactPoint: [
@@ -129,15 +129,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             },
             {
               "@type": "WebSite",
-              "@id": "https://niointernett.lovable.app/#website",
-              url: "https://niointernett.lovable.app",
+              "@id": "https://niofibrainternet.lovable.app/#website",
+              url: "https://niofibrainternet.lovable.app",
               name: "Nio Internet",
               inLanguage: "pt-BR",
-              publisher: { "@id": "https://niointernett.lovable.app/#organization" },
+              publisher: { "@id": "https://niofibrainternet.lovable.app/#organization" },
               potentialAction: {
                 "@type": "SearchAction",
                 target:
-                  "https://niointernett.lovable.app/?s={search_term_string}",
+                  "https://niofibrainternet.lovable.app/?s={search_term_string}",
                 "query-input": "required name=search_term_string",
               },
             },
@@ -154,7 +154,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="pt-BR">
       <head>
         <HeadContent />
       </head>
