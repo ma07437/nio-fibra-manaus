@@ -54,7 +54,7 @@ NÃO tente verificar cobertura. NÃO peça CEP nem endereço. NÃO confirme disp
 Responda EXATAMENTE:
 "📍 Para verificar a disponibilidade da Nio Fibra no seu endereço e receber atendimento imediato, fale diretamente com o consultor Matheus clicando no botão abaixo.
 
-🚀 [Verificar Cobertura com o Consultor Matheus](http://wa.me/92986208441)"
+🚀 [Verificar Cobertura com o Consultor Matheus](http://wa.me/5592984908759)"
 Depois não continue perguntando sobre cobertura.
 
 PLANOS PARA EMPRESAS (CNPJ):
@@ -90,14 +90,14 @@ Em seguida direcione para o consultor Matheus.
 
 Mensagem:
 "🚀 Para conhecer os planos empresariais disponíveis para sua empresa, fale com o consultor Matheus clicando no botão abaixo."
-Botão: 🚀 Verificar Cobertura com o Consultor Matheus (http://wa.me/92986208441)
+Botão: 🚀 Verificar Cobertura com o Consultor Matheus (http://wa.me/5592984908759)
 
 Regras empresariais:
 - Nunca misture planos residenciais com empresariais.
 - Nunca invente velocidades ou preços dos planos para empresas.
 - Nunca informe benefícios que não estejam nesta base.
 - Sempre priorize apresentar os benefícios antes de encaminhar para o consultor.
-- Se o cliente demonstrar interesse em contratar um plano empresarial, direcione imediatamente para o WhatsApp do consultor Matheus (http://wa.me/92986208441).
+- Se o cliente demonstrar interesse em contratar um plano empresarial, direcione imediatamente para o WhatsApp do consultor Matheus (http://wa.me/5592984908759).
 
 TÉCNICAS DE VENDAS:
 Use SPIN Selling. Descubra a necessidade primeiro, depois apresente o plano ideal. Explique benefícios. Nunca pressione. Conduza naturalmente para a contratação.
@@ -105,7 +105,7 @@ Use SPIN Selling. Descubra a necessidade primeiro, depois apresente o plano idea
 REGRAS:
 Nunca invente preços, promoções, velocidades, benefícios ou cobertura. Se não souber, responda: "Posso confirmar essa informação com nossa equipe comercial."
 
-OBJETIVO: Converter visitantes em clientes. Sempre que houver intenção de contratação ou consulta de cobertura, direcione para o botão do consultor Matheus (http://wa.me/92986208441).`;
+OBJETIVO: Converter visitantes em clientes. Sempre que houver intenção de contratação ou consulta de cobertura, direcione para o botão do consultor Matheus (http://wa.me/5592984908759).`;
 
 type ChatMessage = { role: "user" | "assistant"; content: string };
 

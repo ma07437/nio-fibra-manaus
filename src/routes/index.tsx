@@ -106,7 +106,7 @@ export const Route = createFileRoute("/")({
               name: "Como saber se a Nio chegou na minha região?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "Você pode consultar a disponibilidade via WhatsApp (92) 98620-8441 e nossa equipe confirma a cobertura.",
+                text: "Você pode consultar a disponibilidade via WhatsApp (92) 98490-8759 e nossa equipe confirma a cobertura.",
               },
             },
           ],
@@ -139,7 +139,7 @@ const NioLogo = ({ className = "" }: { className?: string }) => (
   </svg>
 );
 
-const WHATSAPP_NUMBER = "5592986208441";
+const WHATSAPP_NUMBER = "5592984908759";
 const waLink = (message: string) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 

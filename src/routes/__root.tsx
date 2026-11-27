@@ -121,7 +121,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
               contactPoint: [
                 {
                   "@type": "ContactPoint",
-                  telephone: "+55-92-98620-8441",
+                  telephone: "+55-92-98490-8759",
                   contactType: "customer service",
                   areaServed: "BR",
                   availableLanguage: ["Portuguese"],

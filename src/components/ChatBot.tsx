@@ -79,7 +79,7 @@ export function ChatBot() {
         {
           role: "assistant",
           content:
-            "Desculpe, tive um problema para responder agora. Fale com o consultor Matheus: [Falar no WhatsApp](http://wa.me/92986208441)",
+            "Desculpe, tive um problema para responder agora. Fale com o consultor Matheus: [Falar no WhatsApp](http://wa.me/5592984908759)",
         },
       ]);
     } finally {
