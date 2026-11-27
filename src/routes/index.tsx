@@ -22,8 +22,6 @@ import { ChatBot } from "@/components/ChatBot";
 import headerImg from "@/assets/rodape-superior.png.asset.json";
 import whatsappLogo from "@/assets/whatsapp-logo.png.asset.json";
 
-import plan500 from "@/assets/plan-500.jpg";
-import plan500new from "@/assets/plan-500-mega.jpg";
 import planEssencial from "@/assets/plan-essencial.jpg";
 import planSuper from "@/assets/plan-super.jpg";
 import planUltra from "@/assets/plan-ultra.jpg";
@@ -32,9 +30,9 @@ import heroHouse from "@/assets/hero-house.jpg";
 
 const SITE_URL = "https://niofibrainternet.lovable.app";
 const HOME_TITLE =
-  "Internet Wi-Fi Fibra Óptica Nio — 500 Mega a 1 Giga";
+  "Internet Wi-Fi Fibra Óptica Nio — 600 Mega a 1 Giga";
 const HOME_DESCRIPTION =
-  "Internet Wi-Fi fibra óptica Nio: planos de 500 Mega a 1 Giga a partir de R$ 90, Wi-Fi 6, Globoplay incluso e preço fixo. Para casa e empresas em todo o Brasil.";
+  "Internet Wi-Fi fibra óptica Nio: planos de 600 Mega a 1 Giga a partir de R$ 95, Wi-Fi 6, Globoplay incluso e preço fixo. Para casa e empresas em todo o Brasil.";
 const HOME_OG_IMAGE =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/f166180e-6de3-4a41-a637-1d73856b5bc4";
 
@@ -332,19 +330,6 @@ type Plan = {
 };
 
 const plans: Plan[] = [
-  {
-    name: "Nio Fibra Essencial",
-    speed: "500 Mega",
-    price: "100",
-    cardPrice: "90",
-    image: plan500new,
-    features: [
-      { icon: <Wifi className="h-5 w-5" />, label: "Roteador Wi-Fi 5" },
-      { icon: <Wallet className="h-5 w-5" />, label: "Menor preço, mais economia" },
-    ],
-    description: "Ideal pra quem quer resolver a internet de casa com praticidade, estabilidade e economia.",
-    badge: "Por tempo limitado",
-  },
   {
     name: "Nio Fibra Essencial",
     speed: "600 Mega",

@@ -28,7 +28,6 @@ Diferenciais: ✅ Fibra óptica de alta qualidade ✅ Alta estabilidade ✅ Inte
 
 PLANOS:
 
-NIO FIBRA ESSENCIAL — 500 Mega — R$ 100,00/mês (ou R$ 90,00/mês no cartão).
 Ideal para: casal, estudos, redes sociais, Netflix, YouTube, home office leve.
 Inclui: Internet Fibra + Roteador Wi-Fi.
 
@@ -40,7 +39,7 @@ Inclui: Wi-Fi 6, Globoplay por 12 meses, máxima velocidade, baixíssima latênc
 
 COMO RECOMENDAR:
 Antes de indicar um plano, pergunte: Quantas pessoas usam a internet? Quantos aparelhos? Joga online? Home office? Smart TV?
-Recomende: 1 pessoa/casal → 500 Mega. Família/muitos aparelhos → 800 Mega. Gamers/empresa/casa grande → 1 Giga. Sempre explique o motivo.
+Recomende: 1 pessoa/casal → 600 Mega. Família/muitos aparelhos → 800 Mega. Gamers/empresa/casa grande → 1 Giga. Sempre explique o motivo.
 
 DÚVIDAS FREQUENTES:
 - Estabilidade: "A fibra óptica da Nio oferece alta estabilidade, excelente desempenho para streaming, chamadas de vídeo, jogos online e vários dispositivos conectados."
