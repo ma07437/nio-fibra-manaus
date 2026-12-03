@@ -11,3 +11,7 @@ A Nio oferece planos de internet fibra óptica de 600 Mega a 1 Giga com preço f
 ## Optional
 
 - [Sitemap](/sitemap.xml): Mapa do site em XML.
+
+## Guias
+
+- [Dicas de internet fibra](/dicas): Guias sobre como escolher plano, 600 Mega vs 800 Mega vs 1 Giga, Wi-Fi 6, sinal em casa, streaming e jogos, como a fibra funciona e internet para empresas.

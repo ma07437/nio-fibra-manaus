@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
+import { articles } from "@/content/articles";
 
 const BASE_URL = "https://niofibrainternet.lovable.app";
 
@@ -15,6 +16,8 @@ export const Route = createFileRoute("/sitemap.xml")({
       GET: async () => {
         const entries: SitemapEntry[] = [
           { path: "/", changefreq: "weekly", priority: "1.0" },
+          { path: "/dicas", changefreq: "weekly", priority: "0.7" },
+          ...articles.map((a) => ({ path: `/dicas/${a.slug}`, changefreq: "monthly" as const, priority: "0.6" })),
         ];
 
         const urls = entries

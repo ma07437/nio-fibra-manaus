@@ -12,6 +12,8 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ApiChatRouteImport } from './routes/api/chat'
+import { Route as DicasIndexRouteImport } from './routes/dicas.index'
+import { Route as DicasSlugRouteImport } from './routes/dicas.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -28,35 +30,54 @@ const ApiChatRoute = ApiChatRouteImport.update({
   path: '/api/chat',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DicasIndexRoute = DicasIndexRouteImport.update({
+  id: '/dicas/',
+  path: '/dicas/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DicasSlugRoute = DicasSlugRouteImport.update({
+  id: '/dicas/$slug',
+  path: '/dicas/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/api/chat': typeof ApiChatRoute
+  '/dicas/$slug': typeof DicasSlugRoute
+  '/dicas/': typeof DicasIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/api/chat': typeof ApiChatRoute
+  '/dicas/$slug': typeof DicasSlugRoute
+  '/dicas': typeof DicasIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/api/chat': typeof ApiChatRoute
+  '/dicas/$slug': typeof DicasSlugRoute
+  '/dicas/': typeof DicasIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/sitemap.xml' | '/api/chat'
+  fullPaths: '/' | '/sitemap.xml' | '/api/chat' | '/dicas/$slug' | '/dicas/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/sitemap.xml' | '/api/chat'
-  id: '__root__' | '/' | '/sitemap.xml' | '/api/chat'
+  to: '/' | '/sitemap.xml' | '/api/chat' | '/dicas/$slug' | '/dicas'
+  id:
+    '__root__' | '/' | '/sitemap.xml' | '/api/chat' | '/dicas/$slug' | '/dicas/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   ApiChatRoute: typeof ApiChatRoute
+  DicasSlugRoute: typeof DicasSlugRoute
+  DicasIndexRoute: typeof DicasIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -82,6 +103,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiChatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dicas/': {
+      id: '/dicas/'
+      path: '/dicas'
+      fullPath: '/dicas/'
+      preLoaderRoute: typeof DicasIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dicas/$slug': {
+      id: '/dicas/$slug'
+      path: '/dicas/$slug'
+      fullPath: '/dicas/$slug'
+      preLoaderRoute: typeof DicasSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -89,6 +124,8 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   ApiChatRoute: ApiChatRoute,
+  DicasSlugRoute: DicasSlugRoute,
+  DicasIndexRoute: DicasIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

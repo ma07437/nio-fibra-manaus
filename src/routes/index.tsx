@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import {
   ArrowRight,
@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import awardImg from "@/assets/award.jpg";
 import { ChatBot } from "@/components/ChatBot";
+import { articles } from "@/content/articles";
 import headerImg from "@/assets/rodape-superior.png.asset.json";
 import whatsappLogo from "@/assets/whatsapp-logo.png.asset.json";
 
@@ -63,9 +64,9 @@ export const Route = createFileRoute("/")({
           description:
             "Planos de internet fibra óptica residencial e empresarial com Wi-Fi 6, alta velocidade e internet ilimitada.",
           offers: [
-            { "@type": "Offer", name: "Plano Essencial", category: "Internet Residencial" },
-            { "@type": "Offer", name: "Plano Super", category: "Internet Residencial" },
-            { "@type": "Offer", name: "Plano Ultra", category: "Internet Residencial" },
+            { "@type": "Offer", name: "Nio Fibra Essencial 600 Mega", price: "110.00", priceCurrency: "BRL", category: "Internet Residencial" },
+            { "@type": "Offer", name: "Nio Fibra Super 800 Mega", price: "135.00", priceCurrency: "BRL", category: "Internet Residencial" },
+            { "@type": "Offer", name: "Nio Fibra Ultra 1 Giga", price: "160.00", priceCurrency: "BRL", category: "Internet Residencial" },
           ],
         }),
       },
@@ -481,7 +482,7 @@ const PlanCard = ({ plan }: { plan: Plan }) => (
 );
 
 const Plans = () => (
-  <section className="py-14" style={{ backgroundColor: "var(--brand-cream)" }}>
+  <section id="planos" className="py-14" style={{ backgroundColor: "var(--brand-cream)" }}>
     <div className="mx-auto max-w-6xl px-5">
       <h2 className="text-center text-3xl font-black md:text-4xl" style={{ color: "var(--brand-dark)" }}>
         Qual plano combina mais com você?
@@ -593,6 +594,20 @@ const Footer = () => {
             </button>
           ))}
         </div>
+
+        <h3 className="mt-12 text-lg font-bold">Dicas de internet fibra</h3>
+        <ul className="mt-4 grid gap-2 text-sm md:grid-cols-2">
+          {articles.map((a) => (
+            <li key={a.slug}>
+              <Link to="/dicas/$slug" params={{ slug: a.slug }} className="underline-offset-4 hover:underline">
+                {a.title}
+              </Link>
+            </li>
+          ))}
+          <li>
+            <Link to="/dicas" className="font-semibold underline">Ver todas as dicas</Link>
+          </li>
+        </ul>
 
         <div className="mt-14 flex flex-wrap gap-6 text-sm font-semibold">
           <a href="#">Segurança</a>
