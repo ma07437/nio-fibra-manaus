@@ -63,3 +63,8 @@
     font-family: var(--font-sans);
   }
 }
+
+/* Oculta a marca "Edit with Lovable" injetada pela hospedagem do Lovable */
+#lovable-badge {
+  display: none !important;
+}
