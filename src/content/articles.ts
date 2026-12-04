@@ -236,7 +236,7 @@ export const articles: Article[] = [
       {
         heading: "Nio Fibra Ultra Empresarial — 1 Giga",
         paragraphs: [
-          "Plano para CNPJ com Wi-Fi 6 Mesh, McAfee e preço fixo até 2030: R$ 160,00/mês ou R$ 145,00/mês no cartão de crédito.",
+          "Plano para CNPJ com Wi-Fi 6 Mesh, McAfee e preço fixo até 2030: R$ 170,00/mês ou R$ 155,00/mês no cartão de crédito.",
         ],
       },
     ],

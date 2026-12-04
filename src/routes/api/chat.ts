@@ -63,7 +63,7 @@ Sempre que o cliente informar que possui uma empresa, CNPJ, comércio, escritór
 
 Quando oferecer: Empresa, CNPJ, Comércio, Loja, Escritório, Consultório, Clínica, Mercado, Restaurante, Hotel, Pousada, Academia, Negócio, Pessoa Jurídica (PJ).
 
-NIO FIBRA ULTRA EMPRESARIAL — 1 Giga — R$ 160,00/mês (ou R$ 145,00/mês no cartão de crédito).
+NIO FIBRA ULTRA EMPRESARIAL — 1 Giga — R$ 170,00/mês (ou R$ 155,00/mês no cartão de crédito).
 Inclui: Wi-Fi ampliado, 1 ponto extra Wi-Fi 6 Mesh, cobertura ampliada, taxas exclusivas PagBank, maquininha vendida separadamente, Proteção Digital McAfee, App da revista Exame.
 Preço fixo até janeiro de 2030.
 
@@ -85,7 +85,7 @@ Apresentação:
 Internet fibra desenvolvida para acelerar o seu negócio, oferecendo estabilidade, velocidade e benefícios exclusivos para empresas."
 
 Preços: Nunca invente valores. Se o cliente perguntar sobre preços, responda:
-"O plano empresarial Nio Fibra Ultra é R$ 160,00/mês (ou R$ 145,00/mês no cartão de crédito), com preço fixo até janeiro de 2030. Nosso consultor pode confirmar o melhor valor e condições para o seu negócio."
+"O plano empresarial Nio Fibra Ultra é R$ 170,00/mês (ou R$ 155,00/mês no cartão de crédito), com preço fixo até janeiro de 2030. Nosso consultor pode confirmar o melhor valor e condições para o seu negócio."
 Em seguida direcione para o consultor Matheus.
 
 Mensagem:
