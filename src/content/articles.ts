@@ -68,13 +68,13 @@ export const articles: Article[] = [
       {
         heading: "Nio Fibra Super — 800 Mega",
         paragraphs: [
-          "Para famílias com vários aparelhos ligados ao mesmo tempo. R$ 135,00/mês ou R$ 120,00/mês no cartão de crédito.",
+          "Para famílias com vários aparelhos ligados ao mesmo tempo. R$ 140,00/mês ou R$ 125,00/mês no cartão de crédito. Inclui 1 chip 5G 10 GB.",
         ],
       },
       {
         heading: "Nio Fibra Ultra — 1 Giga",
         paragraphs: [
-          "Para casas muito conectadas, jogos online, downloads pesados e trabalho com arquivos grandes. R$ 160,00/mês ou R$ 145,00/mês no cartão de crédito.",
+          "Para casas muito conectadas, jogos online, downloads pesados e trabalho com arquivos grandes. R$ 170,00/mês ou R$ 155,00/mês no cartão de crédito. Inclui 1 chip 5G 20 GB e Globoplay 12 meses.",
         ],
       },
       {

@@ -16,6 +16,7 @@ import {
   Plus,
   User,
   Accessibility,
+  Smartphone,
 } from "lucide-react";
 import awardImg from "@/assets/award.jpg";
 import { ChatBot } from "@/components/ChatBot";
@@ -31,9 +32,9 @@ import heroHouse from "@/assets/hero-house.jpg";
 
 const SITE_URL = "https://niofibrainternet.lovable.app";
 const HOME_TITLE =
-  "Internet Wi-Fi Fibra Óptica Nio — 600 Mega a 1 Giga";
+  "Internet Fibra Nio em Manaus — 600 Mega a 1 Giga | Matheus Almeida";
 const HOME_DESCRIPTION =
-  "Internet Wi-Fi fibra óptica Nio: planos de 600 Mega a 1 Giga a partir de R$ 95, Wi-Fi 6, Globoplay incluso e preço fixo. Para casa e empresas em todo o Brasil.";
+  "Internet fibra Nio em Manaus: 600 Mega R$ 110/mês, 800 Mega R$ 140/mês e 1 Giga a partir de R$ 170/mês. Wi-Fi 6, Globoplay incluso, preço fixo até janeiro de 2030 e instalação grátis sujeita à viabilidade. Consulte a cobertura pelo CEP no WhatsApp (92) 98490-8759.";
 const HOME_OG_IMAGE =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/f166180e-6de3-4a41-a637-1d73856b5bc4";
 
@@ -60,13 +61,18 @@ export const Route = createFileRoute("/")({
           "@type": "Service",
           serviceType: "Internet Fibra Óptica",
           provider: { "@type": "Organization", name: "Nio Internet", url: SITE_URL },
-          areaServed: { "@type": "Country", name: "Brasil" },
+          areaServed: {
+            "@type": "City",
+            name: "Manaus",
+            containedInPlace: { "@type": "State", name: "Amazonas", containedInPlace: { "@type": "Country", name: "Brasil" } },
+          },
+          telephone: "+55-92-98490-8759",
           description:
             "Planos de internet fibra óptica residencial e empresarial com Wi-Fi 6, alta velocidade e internet ilimitada.",
           offers: [
             { "@type": "Offer", name: "Nio Fibra Essencial 600 Mega", price: "110.00", priceCurrency: "BRL", category: "Internet Residencial" },
-            { "@type": "Offer", name: "Nio Fibra Super 800 Mega", price: "135.00", priceCurrency: "BRL", category: "Internet Residencial" },
-            { "@type": "Offer", name: "Nio Fibra Ultra 1 Giga", price: "160.00", priceCurrency: "BRL", category: "Internet Residencial" },
+            { "@type": "Offer", name: "Nio Fibra Super 800 Mega", price: "140.00", priceCurrency: "BRL", category: "Internet Residencial" },
+            { "@type": "Offer", name: "Nio Fibra Ultra 1 Giga", price: "170.00", priceCurrency: "BRL", category: "Internet Residencial" },
           ],
         }),
       },
@@ -76,6 +82,14 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "FAQPage",
           mainEntity: [
+            {
+              "@type": "Question",
+              name: "A Nio Fibra atende em Manaus?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Sim. A Nio Fibra atende Manaus, com cobertura que varia por CEP e bairro. Envie seu CEP no WhatsApp (92) 98490-8759 para confirmar a cobertura e agendar a instalação.",
+              },
+            },
             {
               "@type": "Question",
               name: "A Nio Internet oferece Wi-Fi 6?",
@@ -197,10 +211,10 @@ const heroSlides: Slide[] = [
     title: (
       <>
         A internet fibra{" "}
-        <span style={{ color: "var(--brand-green)" }}>com preço fixo</span> até Jan/2028
+        <span style={{ color: "var(--brand-green)" }}>com preço fixo</span> até janeiro de 2030
       </>
     ),
-    caption: "Planos a partir de R$ 100/mês — sem reajuste surpresa.",
+    caption: "Planos a partir de R$ 110/mês — sem reajuste surpresa.",
   },
 ];
 
@@ -228,7 +242,7 @@ const Hero = () => {
       <div className="relative">
         <div className="mx-auto max-w-6xl px-5 pt-8 md:pt-10">
           <h1 className="text-center text-2xl font-black leading-tight tracking-tight md:text-left md:text-3xl" style={{ color: "oklch(0.32 0.12 145)" }}>
-            Nio Internet — Fibra Óptica de Alta Velocidade com Wi-Fi 6
+            Internet Fibra Nio em Manaus — Fibra Óptica de Alta Velocidade com Wi-Fi 6
           </h1>
         </div>
         <div
@@ -346,10 +360,18 @@ const plans: Plan[] = [
   {
     name: "Nio Fibra Super",
     speed: "800 Mega",
-    price: "135",
-    cardPrice: "120",
+    price: "140",
+    cardPrice: "125",
     image: planSuper,
     features: [
+      {
+        icon: <Smartphone className="h-5 w-5" />,
+        label: (
+          <span>
+            1 chip <span className="font-bold">5G 10 GB</span>
+          </span>
+        ),
+      },
       {
         icon: <PlayCircle className="h-5 w-5" />,
         label: (
@@ -379,11 +401,19 @@ const plans: Plan[] = [
   {
     name: "Nio Fibra Ultra",
     speed: "1 Giga",
-    price: "160",
-    cardPrice: "145",
+    price: "170",
+    cardPrice: "155",
 
     image: planUltra,
     features: [
+      {
+        icon: <Smartphone className="h-5 w-5" />,
+        label: (
+          <span>
+            1 chip <span className="font-bold">5G 20 GB</span>
+          </span>
+        ),
+      },
       {
         icon: <PlayCircle className="h-5 w-5" />,
         label: (
@@ -704,6 +734,25 @@ function Index() {
       <main>
         <Hero />
         <Plans />
+        <section className="py-14" style={{ backgroundColor: "var(--brand-cream)" }}>
+          <div className="mx-auto max-w-4xl px-5 text-center">
+            <h2 className="text-3xl font-black md:text-4xl" style={{ color: "var(--brand-dark)" }}>
+              Internet Fibra Nio em Manaus
+            </h2>
+            <p className="mt-4 leading-relaxed text-slate-700">
+              A Nio Fibra atende Manaus com fibra óptica até dentro de casa, roteador incluído e preço fixo até janeiro de 2030. A cobertura varia por CEP e bairro, com atendimento em regiões como Centro, Nova Cidade, Zona Leste, São José Operário e Novo Aleixo.
+            </p>
+            <a
+              href="https://wa.me/5592984908759"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-block rounded-full px-6 py-3 font-semibold text-white"
+              style={{ backgroundColor: "var(--brand-pink)" }}
+            >
+              Consultar cobertura no WhatsApp
+            </a>
+          </div>
+        </section>
         <Business />
       </main>
       <Footer />

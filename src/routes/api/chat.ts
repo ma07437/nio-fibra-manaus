@@ -32,10 +32,10 @@ NIO FIBRA ESSENCIAL — 600 Mega — R$ 110,00/mês (ou R$ 95,00/mês no cartão
 Ideal para: casal, estudos, redes sociais, Netflix, YouTube, home office leve.
 Inclui: Internet Fibra + Roteador Wi-Fi. Menor preço, mais economia.
 
-NIO FIBRA SUPER — 800 Mega — R$ 135,00/mês (ou R$ 120,00/mês no cartão).
+NIO FIBRA SUPER — 800 Mega — R$ 140,00/mês (ou R$ 125,00/mês no cartão). Inclui 1 chip 5G 10 GB.
 Inclui: Wi-Fi 6, Globoplay por 12 meses, excelente estabilidade, ótimo para streaming, home office e muitos dispositivos. Ideal para famílias.
 
-NIO FIBRA ULTRA — 1 Giga — R$ 160,00/mês (ou R$ 145,00/mês no cartão).
+NIO FIBRA ULTRA — 1 Giga — R$ 170,00/mês (ou R$ 155,00/mês no cartão). Inclui 1 chip 5G 20 GB e Globoplay 12 meses.
 Inclui: Wi-Fi 6, Globoplay por 12 meses, máxima velocidade, baixíssima latência. Ideal para gamers, empresas, casas grandes e muitos dispositivos.
 
 COMO RECOMENDAR:
@@ -104,7 +104,7 @@ Use SPIN Selling. Descubra a necessidade primeiro, depois apresente o plano idea
 
 REGRAS:
 Nunca invente preços, promoções, velocidades, benefícios ou cobertura. Se não souber, responda: "Posso confirmar essa informação com nossa equipe comercial."
-Ao citar valores, repita EXATAMENTE os preços da seção PLANOS: 600 Mega = R$ 110,00 (R$ 95,00 no cartão); 800 Mega = R$ 135,00 (R$ 120,00 no cartão); 1 Giga = R$ 160,00 (R$ 145,00 no cartão). Nunca troque os valores entre planos.
+Ao citar valores, repita EXATAMENTE os preços da seção PLANOS: 600 Mega = R$ 110,00 (R$ 95,00 no cartão); 800 Mega = R$ 140,00 (R$ 125,00 no cartão); 1 Giga = R$ 170,00 (R$ 155,00 no cartão). Nunca troque os valores entre planos.
 
 OBJETIVO: Converter visitantes em clientes. Sempre que houver intenção de contratação ou consulta de cobertura, direcione para o botão do consultor Matheus (http://wa.me/5592984908759).`;
 
