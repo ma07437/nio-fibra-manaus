@@ -80,6 +80,36 @@ export const Route = createFileRoute("/")({
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
+          "@type": "InternetServiceProvider",
+          name: "Matheus Almeida — Nio Fibra Manaus",
+          description:
+            "Consultor Nio Fibra em Manaus. Internet fibra óptica residencial e empresarial de 600 Mega a 1 Giga, com Wi-Fi 6, preço fixo até janeiro de 2030 e instalação grátis sujeita à viabilidade.",
+          url: SITE_URL,
+          telephone: "+55-92-98490-8759",
+          priceRange: "R$ 110 - R$ 200",
+          areaServed: {
+            "@type": "City",
+            name: "Manaus",
+            containedInPlace: { "@type": "State", name: "Amazonas", containedInPlace: { "@type": "Country", name: "Brasil" } },
+          },
+          sameAs: [
+            "https://sites.google.com/view/nio-fibra-manaus",
+            "https://www.tiktok.com/@nio.fibra",
+            "https://www.facebook.com/100006195881493",
+          ],
+          contactPoint: {
+            "@type": "ContactPoint",
+            telephone: "+55-92-98490-8759",
+            contactType: "sales",
+            areaServed: "BR-AM",
+            availableLanguage: "Portuguese",
+          },
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
           "@type": "FAQPage",
           mainEntity: [
             {
