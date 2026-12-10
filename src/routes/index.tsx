@@ -34,7 +34,7 @@ const SITE_URL = "https://niofibrainternet.lovable.app";
 const HOME_TITLE =
   "Internet Fibra Nio em Manaus — 600 Mega a 1 Giga | Matheus Almeida";
 const HOME_DESCRIPTION =
-  "Internet fibra Nio em Manaus: 600 Mega R$ 110/mês, 800 Mega R$ 140/mês e 1 Giga a partir de R$ 170/mês. Wi-Fi 6, Globoplay incluso, preço fixo até janeiro de 2030 e instalação grátis sujeita à viabilidade. Consulte a cobertura pelo CEP no WhatsApp (92) 98490-8759.";
+  "Internet fibra Nio em Manaus: 600 Mega R$ 110, 800 Mega R$ 140 e 1 Giga R$ 170/mês, com Wi-Fi 6 e preço fixo até janeiro de 2030. Consulte a cobertura pelo CEP.";
 const HOME_OG_IMAGE =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/f166180e-6de3-4a41-a637-1d73856b5bc4";
 
