@@ -112,10 +112,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@graph": [
             {
               "@type": "Organization",
-              "@id": "https://niofibramanaus.pages.dev/#organization",
+              "@id": "https://niofibramanaus.sites-de-vendas-nio-fibra.workers.dev/#organization",
               name: "Nio Internet",
-              url: "https://niofibramanaus.pages.dev",
-              logo: "https://niofibramanaus.pages.dev/favicon.ico",
+              url: "https://niofibramanaus.sites-de-vendas-nio-fibra.workers.dev",
+              logo: "https://niofibramanaus.sites-de-vendas-nio-fibra.workers.dev/favicon.ico",
               description:
                 "Provedor de internet fibra óptica com planos residenciais e empresariais, Wi-Fi 6 e alta velocidade.",
               contactPoint: [
@@ -130,11 +130,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             },
             {
               "@type": "WebSite",
-              "@id": "https://niofibramanaus.pages.dev/#website",
-              url: "https://niofibramanaus.pages.dev",
+              "@id": "https://niofibramanaus.sites-de-vendas-nio-fibra.workers.dev/#website",
+              url: "https://niofibramanaus.sites-de-vendas-nio-fibra.workers.dev",
               name: "Nio Internet",
               inLanguage: "pt-BR",
-              publisher: { "@id": "https://niofibramanaus.pages.dev/#organization" },
+              publisher: { "@id": "https://niofibramanaus.sites-de-vendas-nio-fibra.workers.dev/#organization" },
             },
           ],
         }),

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://niofibramanaus.pages.dev/sitemap.xml
+Sitemap: https://niofibramanaus.sites-de-vendas-nio-fibra.workers.dev/sitemap.xml

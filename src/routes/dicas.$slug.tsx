@@ -1,7 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { articles, getArticle } from "@/content/articles";
 
-const SITE_URL = "https://niofibramanaus.pages.dev";
+const SITE_URL = "https://niofibramanaus.sites-de-vendas-nio-fibra.workers.dev";
 const WA = "5592984908759";
 
 export const Route = createFileRoute("/dicas/$slug")({

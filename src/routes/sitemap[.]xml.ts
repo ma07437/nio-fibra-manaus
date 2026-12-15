@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { articles } from "@/content/articles";
 
-const BASE_URL = "https://niofibramanaus.pages.dev";
+const BASE_URL = "https://niofibramanaus.sites-de-vendas-nio-fibra.workers.dev";
 
 interface SitemapEntry {
   path: string;
