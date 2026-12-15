@@ -80,6 +80,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#00A651" },
       { name: "google-site-verification", content: "6Ai6gGOR6m-GWM2EueEiMrVZQnyagiVBsVtmDih7L-c" },
+      { name: "msvalidate.01", content: "6735F1E28558BFA0C1DE63B59CBFE31B" },
       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
       { name: "googlebot", content: "index, follow" },
       { name: "author", content: "Nio Internet" },
