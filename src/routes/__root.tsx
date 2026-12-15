@@ -112,10 +112,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@graph": [
             {
               "@type": "Organization",
-              "@id": "https://niofibrainternet.lovable.app/#organization",
+              "@id": "https://niofibramanaus.pages.dev/#organization",
               name: "Nio Internet",
-              url: "https://niofibrainternet.lovable.app",
-              logo: "https://niofibrainternet.lovable.app/favicon.ico",
+              url: "https://niofibramanaus.pages.dev",
+              logo: "https://niofibramanaus.pages.dev/favicon.ico",
               description:
                 "Provedor de internet fibra óptica com planos residenciais e empresariais, Wi-Fi 6 e alta velocidade.",
               contactPoint: [
@@ -130,11 +130,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             },
             {
               "@type": "WebSite",
-              "@id": "https://niofibrainternet.lovable.app/#website",
-              url: "https://niofibrainternet.lovable.app",
+              "@id": "https://niofibramanaus.pages.dev/#website",
+              url: "https://niofibramanaus.pages.dev",
               name: "Nio Internet",
               inLanguage: "pt-BR",
-              publisher: { "@id": "https://niofibrainternet.lovable.app/#organization" },
+              publisher: { "@id": "https://niofibramanaus.pages.dev/#organization" },
             },
           ],
         }),

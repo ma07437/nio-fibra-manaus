@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { articles } from "@/content/articles";
 
-const SITE_URL = "https://niofibrainternet.lovable.app";
+const SITE_URL = "https://niofibramanaus.pages.dev";
 const TITLE = "Dicas e guias de internet fibra óptica | Nio Fibra";
 const DESCRIPTION =
   "Guias da Nio Fibra para escolher o plano de internet fibra ideal, entender Wi-Fi 6, melhorar o sinal em casa e contratar internet para empresas.";

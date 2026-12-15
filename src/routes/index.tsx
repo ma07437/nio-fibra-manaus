@@ -30,7 +30,7 @@ import planUltra from "@/assets/plan-ultra.jpg";
 import buildingImg from "@/assets/building-balloon.jpg";
 import heroHouse from "@/assets/hero-house.jpg";
 
-const SITE_URL = "https://niofibrainternet.lovable.app";
+const SITE_URL = "https://niofibramanaus.pages.dev";
 const HOME_TITLE =
   "Internet Fibra Nio em Manaus — 600 Mega a 1 Giga | Matheus Almeida";
 const HOME_DESCRIPTION =
