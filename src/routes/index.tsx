@@ -17,12 +17,12 @@ import {
   User,
   Accessibility,
   Smartphone,
+  MessageCircle,
 } from "lucide-react";
 import awardImg from "@/assets/award.jpg";
 import { ChatBot } from "@/components/ChatBot";
 import { articles } from "@/content/articles";
-import headerImg from "@/assets/rodape-superior.png.asset.json";
-import whatsappLogo from "@/assets/whatsapp-logo.png.asset.json";
+import logoNio from "@/assets/logo-nio.png";
 
 import planEssencial from "@/assets/plan-essencial.jpg";
 import planSuper from "@/assets/plan-super.jpg";
@@ -187,19 +187,18 @@ const waLink = (message: string) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
 const Header = () => (
-  <header className="sticky top-0 z-40 w-full">
-    <a
-      href="http://niointernet.com.br/ajuda"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Já sou cliente - Central de ajuda Nio"
-    >
-      <img
-        src={headerImg.url}
-        alt="Nio - Já sou cliente"
-        className="block w-full h-auto"
-      />
-    </a>
+  <header className="sticky top-0 z-40 w-full bg-white shadow-sm">
+    <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2">
+      <img src={logoNio} alt="Nio" className="h-9 w-auto" />
+      <a
+        href="https://www.niointernet.com.br/ajuda"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="text-sm font-semibold text-neutral-800 underline-offset-2 hover:underline"
+      >
+        Já sou cliente
+      </a>
+    </div>
   </header>
 );
 
@@ -693,13 +692,9 @@ const Footer = () => {
           className="flex w-full items-center justify-center gap-3 rounded-full py-5 text-center text-base font-semibold text-white shadow-lg"
           style={{ backgroundColor: "var(--brand-pink)" }}
         >
-          <img
-            src={whatsappLogo.url}
-            alt="WhatsApp"
-            width={28}
-            height={28}
-            className="h-7 w-7 shrink-0 rounded-full bg-white p-0.5"
-          />
+          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white">
+            <MessageCircle className="h-5 w-5" style={{ color: "var(--brand-pink)" }} />
+          </span>
           <span>
             Será que a Nio chegou aí?
             <br />
